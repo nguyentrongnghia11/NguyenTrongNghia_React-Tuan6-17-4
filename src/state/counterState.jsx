@@ -16,3 +16,10 @@ export const userState = atom({
   key: "user",
   default: null,
 });
+
+
+export const todosState = atom({
+  key: "todos",
+  default: [{name: "Todo 1", completed: false}, {name: "Todo 2", completed: false}, {name: "Todo 3", completed: false}],
+});
+
